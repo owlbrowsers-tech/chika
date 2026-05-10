@@ -1,0 +1,20 @@
+pip install -r requirements.txt
+
+
+gunicorn your_application.wsgi erro
+
+
+uvicorn main:app --host 0.0.0.0 --port $PORT
+
+
+https://github.com/owlbrowsers-tech/chika
+
+
+
+https://api.render.com/deploy/srv-d7vr8omgvqtc73cv0rtg?key=mEritYZ6-S8
+
+https://chika-j1uv.onrender.com
+
+srv-d7vr8omgvqtc73cv0rtg
+
+https://chika-j1uv.onrender.com
